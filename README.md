@@ -46,9 +46,9 @@ All keys and values are automatically converted to lowercase to keep the data co
 ## How to Run
 
 Make sure Python 3 is installed and run:
-
+```
 python user_configuration_manager.py
-
+```
 ---
 
 ## Example Usage
@@ -59,4 +59,5 @@ add_setting(user_settings, ("Theme", "Dark"))
 update_setting(user_settings, ("Theme", "Light"))  
 delete_setting(user_settings, "Theme")  
 print(view_settings(user_settings))
+
 
